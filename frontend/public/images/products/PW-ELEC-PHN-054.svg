@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <defs>
+    <linearGradient id="bg-PW-ELEC-PHN-054" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8F7FF"/>
+      <stop offset="100%" stop-color="#EDE9FE"/>
+    </linearGradient>
+    <linearGradient id="scr-PW-ELEC-PHN-054" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E40AF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#bg-PW-ELEC-PHN-054)"/>
+  <circle cx="560" cy="60" r="85" fill="#DC2626" opacity="0.10"/>
+  <circle cx="80" cy="360" r="75" fill="#DC2626" opacity="0.10"/>
+  
+      <rect x="235" y="48" width="170" height="316" rx="28" fill="#1E3A8A" stroke="#CBD5E1" stroke-width="2"/>
+      <rect x="246" y="60" width="148" height="292" rx="20" fill="url(#scr-PW-ELEC-PHN-054)"/>
+      <rect x="292" y="68" width="56" height="12" rx="6" fill="#0F172A" opacity="0.85"/>
+      <text x="320" y="192" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="800">ONEPLUS</text>
+      <text x="320" y="218" text-anchor="middle" fill="#EDE9FE" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600">OnePlus 13 5G</text>
+      <text x="320" y="242" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="11" opacity="0.9">SD 8 Elite • 6000mAh</text>
+    
+  <text x="320" y="396" text-anchor="middle" fill="#64668B" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600">PriceWise Curated Product Visual • PW-ELEC-PHN-054</text>
+</svg>

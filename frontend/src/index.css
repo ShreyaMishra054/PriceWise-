@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #FFFFFF;
+    color: #25264A;
+    font-family: 'Inter', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    color: #25264A;
+  }
+}
+
+.pw-card {
+  @apply bg-white border border-pw-border rounded-2xl shadow-card transition-all duration-200;
+}
+
+.pw-card:hover {
+  @apply shadow-card-hover border-purple-200;
+}
+
+.pw-btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl bg-pw-primary px-5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-pw-primary-hover focus:outline-none focus:ring-2 focus:ring-pw-accent focus:ring-offset-2 transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.pw-btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl bg-pw-secondary px-4 py-2.5 text-sm font-semibold text-pw-primary hover:bg-purple-200/70 focus:outline-none focus:ring-2 focus:ring-pw-accent focus:ring-offset-2 transition-colors;
+}

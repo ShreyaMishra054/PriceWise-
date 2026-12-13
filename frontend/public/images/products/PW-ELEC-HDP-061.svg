@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <defs>
+    <linearGradient id="bg-PW-ELEC-HDP-061" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8F7FF"/>
+      <stop offset="100%" stop-color="#EDE9FE"/>
+    </linearGradient>
+    <linearGradient id="scr-PW-ELEC-HDP-061" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#075985"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#bg-PW-ELEC-HDP-061)"/>
+  <circle cx="560" cy="60" r="85" fill="#0284C7" opacity="0.10"/>
+  <circle cx="80" cy="360" r="75" fill="#0284C7" opacity="0.10"/>
+  
+      <path d="M195 230 C195 110, 445 110, 445 230" fill="none" stroke="#334155" stroke-width="22" stroke-linecap="round"/>
+      <rect x="165" y="210" width="60" height="110" rx="28" fill="url(#scr-PW-ELEC-HDP-061)" stroke="#334155" stroke-width="4"/>
+      <rect x="415" y="210" width="60" height="110" rx="28" fill="url(#scr-PW-ELEC-HDP-061)" stroke="#334155" stroke-width="4"/>
+      <text x="320" y="242" text-anchor="middle" fill="#25264A" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800">SENNHEISER</text>
+      <text x="320" y="268" text-anchor="middle" fill="#7C3AED" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">Momentum 4 Wireless</text>
+      <text x="320" y="292" text-anchor="middle" fill="#64668B" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="600">60h Battery • aptX</text>
+    
+  <text x="320" y="396" text-anchor="middle" fill="#64668B" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600">PriceWise Curated Product Visual • PW-ELEC-HDP-061</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <defs>
+    <linearGradient id="bg-PW-FASH-SHIRT-067" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8F7FF"/>
+      <stop offset="100%" stop-color="#EDE9FE"/>
+    </linearGradient>
+    <linearGradient id="scr-PW-FASH-SHIRT-067" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#075985"/>
+      <stop offset="100%" stop-color="#BAE6FD"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#bg-PW-FASH-SHIRT-067)"/>
+  <circle cx="560" cy="60" r="85" fill="#38BDF8" opacity="0.10"/>
+  <circle cx="80" cy="360" r="75" fill="#38BDF8" opacity="0.10"/>
+  
+      <rect x="130" y="72" width="380" height="266" rx="28" fill="url(#scr-PW-FASH-SHIRT-067)" stroke="#0284C7" stroke-width="3"/>
+      <circle cx="320" cy="140" r="36" fill="#FFFFFF" fill-opacity="0.2"/>
+      <text x="320" y="148" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="800">MA</text>
+      <text x="320" y="210" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="800">Marks &amp; Spencer</text>
+      <text x="320" y="242" text-anchor="middle" fill="#EDE9FE" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="600">Pure Linen Shirt</text>
+      <rect x="200" y="264" width="240" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.22"/>
+      <text x="320" y="282" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="600">100% European Linen</text>
+    
+  <text x="320" y="396" text-anchor="middle" fill="#64668B" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600">PriceWise Curated Product Visual • PW-FASH-SHIRT-067</text>
+</svg>

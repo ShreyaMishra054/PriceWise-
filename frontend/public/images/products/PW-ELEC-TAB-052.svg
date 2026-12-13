@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <defs>
+    <linearGradient id="bg-PW-ELEC-TAB-052" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8F7FF"/>
+      <stop offset="100%" stop-color="#EDE9FE"/>
+    </linearGradient>
+    <linearGradient id="scr-PW-ELEC-TAB-052" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#713F12"/>
+      <stop offset="100%" stop-color="#FACC15"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#bg-PW-ELEC-TAB-052)"/>
+  <circle cx="560" cy="60" r="85" fill="#EAB308" opacity="0.10"/>
+  <circle cx="80" cy="360" r="75" fill="#EAB308" opacity="0.10"/>
+  
+      <rect x="145" y="64" width="350" height="252" rx="24" fill="#CA8A04" stroke="#CBD5E1" stroke-width="2"/>
+      <rect x="161" y="80" width="318" height="220" rx="14" fill="url(#scr-PW-ELEC-TAB-052)"/>
+      <circle cx="320" cy="72" r="2.5" fill="#FFFFFF" opacity="0.8"/>
+      <rect x="512" y="90" width="12" height="196" rx="6" fill="#EAB308" opacity="0.85"/>
+      <polygon points="512,90 524,90 518,74" fill="#F8FAFC" stroke="#EAB308" stroke-width="1.5"/>
+      <text x="320" y="172" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="800">REALME</text>
+      <text x="320" y="202" text-anchor="middle" fill="#EDE9FE" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="600">Realme Pad 2</text>
+      <rect x="220" y="222" width="200" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.2"/>
+      <text x="320" y="239" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Arial,sans-serif" font-size="11.5" font-weight="600">11.5" 2K 120Hz • 128GB</text>
+    
+  <text x="320" y="396" text-anchor="middle" fill="#64668B" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600">PriceWise Curated Product Visual • PW-ELEC-TAB-052</text>
+</svg>
